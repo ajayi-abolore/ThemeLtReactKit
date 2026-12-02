@@ -7,7 +7,7 @@ export default defineConfig(() => ({
     react(),
 
     lifetechReact({
-      themeName: 'ThemeRjReactTest',
+      themeName: 'ThemeRjStoryPress',
       layoutsDirectory: 'src/Layouts',
       viewsDirectory: 'src/Views'
     })
@@ -22,7 +22,7 @@ export default defineConfig(() => ({
         target: 'http://localhost',
         changeOrigin: true,
         rewrite: path =>
-          path.replace(/^\/backend/, '/projects/api/v1/v2')
+          path.replace(/^\/backend/, '/testpackreact/api/v1/v2')
       }
     }
   }

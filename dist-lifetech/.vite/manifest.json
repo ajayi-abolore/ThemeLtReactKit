@@ -1,4 +1,12 @@
 {
+  "_Home.css": {
+    "file": "Assets/css/Home.css",
+    "src": "_Home.css"
+  },
+  "_LtChunk-ApiRequest.js": {
+    "file": "Assets/js/LtChunk-ApiRequest.js",
+    "name": "ApiRequest"
+  },
   "_LtChunk-LifeTechEntry.js": {
     "file": "Assets/js/LtChunk-LifeTechEntry.js",
     "name": "LifeTechEntry",
@@ -34,7 +42,11 @@
     "isEntry": true,
     "imports": [
       "_LtChunk-client.js",
+      "_LtChunk-ApiRequest.js",
       "_LtChunk-LifeTechEntry.js"
+    ],
+    "css": [
+      "Assets/css/Layout_Default.css"
     ]
   },
   "virtual:lifetech-view-View_Admin_DashboardAdmin": {
@@ -74,7 +86,35 @@
     "isEntry": true,
     "imports": [
       "_LtChunk-client.js",
+      "_LtChunk-ApiRequest.js",
       "_LtChunk-LifeTechViewEntry.js"
+    ],
+    "css": [
+      "Assets/css/Home.css"
+    ]
+  },
+  "virtual:lifetech-view-View_Home copy": {
+    "file": "Assets/js/View_Home copy.js",
+    "name": "View_Home copy",
+    "src": "virtual:lifetech-view-View_Home copy",
+    "isEntry": true,
+    "imports": [
+      "_LtChunk-client.js",
+      "_LtChunk-ApiRequest.js",
+      "_LtChunk-LifeTechViewEntry.js"
+    ]
+  },
+  "virtual:lifetech-view-View_Home copy 2": {
+    "file": "Assets/js/View_Home copy 2.js",
+    "name": "View_Home copy 2",
+    "src": "virtual:lifetech-view-View_Home copy 2",
+    "isEntry": true,
+    "imports": [
+      "_LtChunk-client.js",
+      "_LtChunk-LifeTechViewEntry.js"
+    ],
+    "css": [
+      "Assets/css/Home.css"
     ]
   }
 }
